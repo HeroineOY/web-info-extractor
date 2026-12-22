@@ -1,7 +1,7 @@
 [project]
 name = "web-info-extractor"
 version = "0.1.0"
-description = "Add your description here"
+description = "A lightweight Python package and CLI tool for extracting page titles and unique HTTP/HTTPS links."
 readme = "README.md"
 authors = [
     { name = "ouyang", email = "chinglish5201314@gmail.com" }
