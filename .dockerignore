@@ -1,0 +1,27 @@
+# Git metadata and CI configuration
+.git
+.gitignore
+.github
+
+# Local virtual environments (never copy host .venv into the image)
+.venv
+venv
+
+# Build artifacts and Python bytecode caches
+dist
+build
+wheels
+*.egg-info
+__pycache__
+*.py[cod]
+
+# Test, coverage, and linter caches (tests/ is intentionally kept)
+.coverage
+.coverage.*
+htmlcov
+.pytest_cache
+.ruff_cache
+
+# Local tooling and agent instructions not needed inside the container
+.pre-commit-config.yaml
+AGENTS.md
